@@ -156,6 +156,7 @@ This section provides a non-exhaustive list of models for various tasks. For a c
 | **ArabicaQA** | Large-scale dataset for Arabic Question Answering | [GitHub](https://github.com/DataScienceUIBK/ArabicaQA) |
 | **arabic-hate-speech-superset** | Comprehensive hate speech detection dataset | [Hugging Face](https://huggingface.co/datasets/manueltonneau/arabic-hate-speech-superset) |
 | **dialogue-arabic-dialects** | Message-response pairs in Levantine, Egyptian, Gulf dialects | [GitHub](https://github.com/tareknaous/dialogue-arabic-dialects) |
+| **ANT Corpus** | Arabic News Texts from 5 news sources (XML format, 6 categories) | [GitHub](https://antcorpus.github.io/) |
 
 ### Speech Datasets
 
